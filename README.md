@@ -45,12 +45,7 @@ Symfony versions in your `composer.lock`.
 
 ## Installation
 
-The packages are not on Packagist yet, so register the GitHub repositories first:
-
 ```bash
-composer config repositories.msstc4php-dto-generator vcs https://github.com/msstc4php/dto-generator
-composer config repositories.msstc4symfony-dto-generator-bridge vcs https://github.com/msstc4symfony/dto-generator-bridge
-composer config repositories.msstc4symfony-dto-generator-bridge-runtime vcs https://github.com/msstc4symfony/dto-generator-bridge-runtime
 composer require --dev msstc4symfony/dto-generator-bridge
 ```
 

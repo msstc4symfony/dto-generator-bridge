@@ -19,16 +19,6 @@
     ],
     "minimum-stability": "stable",
     "prefer-stable": true,
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/msstc4php/dto-generator"
-        },
-        {
-            "type": "vcs",
-            "url": "https://github.com/msstc4symfony/dto-generator-bridge-runtime"
-        }
-    ],
     "require": {
         "php": ">=7.4",
         "msstc4php/dto-generator": "^1.18",
