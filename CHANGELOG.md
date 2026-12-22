@@ -6,6 +6,14 @@ All notable changes to this package are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.10.2] - 2026-12-22
+
+### Changed
+
+- Requires dto-generator-bridge-runtime 1.4.1: with symfony/serializer 7.4.26, 8.1.14, 8.2.1 and later, which write
+  the type key of every discriminator map that lists the class, 1.4.0 read such a key of a generated DTO into its
+  `additionalProperties` and wrote it back over the discriminator.
+
 ## [1.10.1] - 2026-10-28
 
 ### Fixed
@@ -337,7 +345,8 @@ First release.
   annotations for PHP 7.4 targets.
 - `DtoGeneratorBundle`: the `dto-generator:generate` console command and an optional check on cache warmup.
 
-[Unreleased]: https://github.com/msstc4symfony/dto-generator-bridge/compare/v1.10.1...HEAD
+[Unreleased]: https://github.com/msstc4symfony/dto-generator-bridge/compare/v1.10.2...HEAD
+[1.10.2]: https://github.com/msstc4symfony/dto-generator-bridge/compare/v1.10.1...v1.10.2
 [1.10.1]: https://github.com/msstc4symfony/dto-generator-bridge/compare/v1.10.0...v1.10.1
 [1.10.0]: https://github.com/msstc4symfony/dto-generator-bridge/compare/v1.9.0...v1.10.0
 [1.9.0]: https://github.com/msstc4symfony/dto-generator-bridge/compare/v1.8.0...v1.9.0
