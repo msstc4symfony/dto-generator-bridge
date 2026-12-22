@@ -36,7 +36,6 @@
         "phpstan/phpstan-strict-rules": "^2.0",
         "phpunit/phpunit": "^9.6",
         "rector/rector": "^2.1",
-        "roave/backward-compatibility-check": "^8.20",
         "roave/security-advisories": "dev-latest",
         "spaze/phpstan-disallowed-calls": "^4.0",
         "symfony/framework-bundle": "^5.4|^6.4|^7.4|^8.0",
